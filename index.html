@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Estudios: Corrientes Políticas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(to right, #2563eb, #1e40af);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .section-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+        
+        .icon-box {
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            margin-right: 1rem;
+            color: white;
+            font-size: 1.25rem;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <i class="fas fa-book-reader text-blue-600 text-2xl mr-2"></i>
+                    <span class="font-bold text-xl tracking-tight text-slate-800">EstudioPolítico</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-6 text-sm font-medium">
+                    <a href="#populismo" class="text-slate-600 hover:text-blue-600 transition">Populismo</a>
+                    <a href="#democracia" class="text-slate-600 hover:text-blue-600 transition">Democracia</a>
+                    <a href="#poder" class="text-slate-600 hover:text-blue-600 transition">Poder</a>
+                    <a href="#eleccion" class="text-slate-600 hover:text-blue-600 transition">Elección Racional</a>
+                    <a href="#dinamica" class="text-slate-600 hover:text-blue-600 transition">Dinámica</a>
+                    <a href="#ciencia" class="text-slate-600 hover:text-blue-600 transition">Ciencia Política</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button onclick="toggleMenu()" class="text-slate-600 hover:text-blue-600 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <a href="#populismo" class="block px-4 py-2 text-slate-600 hover:bg-slate-100">Populismo</a>
+            <a href="#democracia" class="block px-4 py-2 text-slate-600 hover:bg-slate-100">Democracia</a>
+            <a href="#poder" class="block px-4 py-2 text-slate-600 hover:bg-slate-100">Poder</a>
+            <a href="#eleccion" class="block px-4 py-2 text-slate-600 hover:bg-slate-100">Elección Racional</a>
+            <a href="#dinamica" class="block px-4 py-2 text-slate-600 hover:bg-slate-100">Dinámica</a>
+            <a href="#ciencia" class="block px-4 py-2 text-slate-600 hover:bg-slate-100">Ciencia Política</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-32 pb-16 px-4 text-center bg-white border-b border-slate-200">
+        <div class="max-w-4xl mx-auto">
+            <span class="inline-block py-1 px-3 rounded-full bg-blue-100 text-blue-700 text-sm font-semibold mb-4">
+                <i class="far fa-calendar-alt mr-2"></i>Fecha: Miércoles 12 de noviembre 2025
+            </span>
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6">
+                Guía de Estudio: <br class="hidden md:block" />
+                <span class="gradient-text">Corrientes Políticas</span>
+            </h1>
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+                Resumen estructurado basado en fuentes de García Jurado, Martínez & Ichuta, Pasquino, Foucault, Durán Migliardi y Sartori.
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-20">
+
+        <!-- I. POPULISMO -->
+        <section id="populismo" class="scroll-mt-24">
+            <div class="section-header">
+                <div class="icon-box bg-blue-600">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-slate-900">I. El Populismo</h2>
+            </div>
+
+            <div class="bg-blue-50 border-l-4 border-blue-500 p-4 mb-8 rounded-r-lg">
+                <p class="text-sm text-blue-800 font-medium">Fuente: R. García Jurado - "Sobre el concepto de Populismo"</p>
+            </div>
+
+            <div class="mb-10">
+                <h3 class="text-xl font-bold mb-6 text-slate-800">1. Los 5 Episodios Históricos</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Card 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 card-hover">
+                        <div class="text-xs font-bold uppercase tracking-wide text-blue-600 mb-2">Siglo XIX</div>
+                        <h4 class="text-lg font-bold mb-2">Populismo Ruso</h4>
+                        <p class="text-slate-600 text-sm">Intelectuales (<i>narodnichestvo</i>) que idealizaban al campesinado y la comuna. No buscaban poder, sino despertar al pueblo.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 card-hover">
+                        <div class="text-xs font-bold uppercase tracking-wide text-blue-600 mb-2">Finales s. XIX</div>
+                        <h4 class="text-lg font-bold mb-2">Populismo Estadounidense</h4>
+                        <p class="text-slate-600 text-sm"><i>People’s Party</i> (1892). Granjeros vs élites financieras. Reformas democráticas (voto secreto, elección senadores).</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 card-hover">
+                        <div class="text-xs font-bold uppercase tracking-wide text-blue-600 mb-2">Mediados s. XX</div>
+                        <h4 class="text-lg font-bold mb-2">Latinoamericano Clásico</h4>
+                        <p class="text-slate-600 text-sm">Perón, Cárdenas, Vargas. Liderazgo carismático, industrialización, masas urbanas y alianzas policlasistas.</p>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 card-hover">
+                        <div class="text-xs font-bold uppercase tracking-wide text-blue-600 mb-2">Finales s. XX</div>
+                        <h4 class="text-lg font-bold mb-2">Extrema Derecha Europea</h4>
+                        <p class="text-slate-600 text-sm">Xenófobos y anti-inmigración (Frente Nacional). Surgen tras la crisis del Estado de bienestar.</p>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 card-hover">
+                        <div class="text-xs font-bold uppercase tracking-wide text-blue-600 mb-2">Finales s. XX</div>
+                        <h4 class="text-lg font-bold mb-2">Neopopulismos Latam</h4>
+                        <p class="text-slate-600 text-sm">Fujimori, Menem, Salinas. Liderazgo carismático + Políticas neoliberales (Liberalismo económico + Populismo político).</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm">
+                <h3 class="text-xl font-bold mb-4 text-slate-800">2. División del Pueblo</h3>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="space-y-2">
+                        <h4 class="font-bold text-blue-700 border-b border-blue-100 pb-2">El Pueblo</h4>
+                        <p class="text-sm text-slate-600">Entidad homogénea, mítica y moralmente superior ("hombre común"). Se define por oposición a la "no-gente" (élite/casta).</p>
+                    </div>
+                    <div class="space-y-2">
+                        <h4 class="font-bold text-red-600 border-b border-red-100 pb-2">Vs. Instituciones</h4>
+                        <p class="text-sm text-slate-600">Relación directa Líder-Pueblo. Salta intermediarios (partidos, congresos) vistos como obstáculos.</p>
+                    </div>
+                    <div class="space-y-2">
+                        <h4 class="font-bold text-amber-600 border-b border-amber-100 pb-2">Vs. Democracia</h4>
+                        <p class="text-sm text-slate-600">Prefiere "democracia plebiscitaria" (aclamación) sobre la representativa (contrapesos).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- II. DEMOCRACIA -->
+        <section id="democracia" class="scroll-mt-24">
+            <div class="section-header">
+                <div class="icon-box bg-emerald-600">
+                    <i class="fas fa-landmark"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-slate-900">II. La Democracia</h2>
+            </div>
+
+            <div class="bg-emerald-50 border-l-4 border-emerald-500 p-4 mb-8 rounded-r-lg">
+                <p class="text-sm text-emerald-800 font-medium">Fuente: Martínez & Ichuta / Pasquino</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-10">
+                <!-- Definiciones -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                    <h3 class="text-lg font-bold mb-4 text-slate-800"><i class="fas fa-book mr-2 text-emerald-500"></i> Definiciones Básicas</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex justify-between border-b border-slate-100 pb-2">
+                            <span class="font-semibold">Política:</span>
+                            <span class="text-slate-600 text-right">Actividad en la <i>Polis</i>.</span>
+                        </li>
+                        <li class="flex justify-between border-b border-slate-100 pb-2">
+                            <span class="font-semibold">Polis:</span>
+                            <span class="text-slate-600 text-right">Ciudad (Espacio público).</span>
+                        </li>
+                        <li class="flex justify-between border-b border-slate-100 pb-2">
+                            <span class="font-semibold">Oikos:</span>
+                            <span class="text-slate-600 text-right">Familia (Espacio privado/doméstico).</span>
+                        </li>
+                        <li class="flex flex-col border-b border-slate-100 pb-2">
+                            <span class="font-semibold mb-1">Denotativa:</span>
+                            <span class="text-slate-600 italic">Demos + Kratos = Poder del pueblo.</span>
+                        </li>
+                        <li class="flex flex-col">
+                            <span class="font-semibold mb-1">Connotativa:</span>
+                            <span class="text-slate-600">Valores modernos (igualdad, libertad, DDHH).</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Funcionamiento -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                    <h3 class="text-lg font-bold mb-4 text-slate-800"><i class="fas fa-cogs mr-2 text-emerald-500"></i> Funcionamiento</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="text-sm font-bold text-slate-700">Directa vs Representativa</h4>
+                            <p class="text-xs text-slate-500">Directa: Pueblo decide (referéndum). Representativa: Pueblo elige a quien decide.</p>
+                        </div>
+                        <div class="bg-emerald-50 p-3 rounded-lg">
+                            <h4 class="text-sm font-bold text-emerald-800 mb-1">Liberalismo y Capitalismo</h4>
+                            <p class="text-xs text-emerald-700">Surgen paralelos. Se crean mutuamente para proteger propiedad y libertad frente al Estado absoluto.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 Momentos -->
+            <div class="overflow-hidden rounded-xl border border-slate-200 shadow-sm">
+                <table class="min-w-full bg-white text-sm">
+                    <thead class="bg-slate-50">
+                        <tr>
+                            <th class="py-3 px-4 text-left font-bold text-slate-600">Griega (Clásica)</th>
+                            <th class="py-3 px-4 text-left font-bold text-slate-600">Moderna (Representativa)</th>
+                            <th class="py-3 px-4 text-left font-bold text-slate-600">Contemporánea</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100">
+                        <tr>
+                            <td class="p-4 align-top">
+                                <ul class="list-disc list-inside text-slate-600 space-y-1">
+                                    <li>Modelo Directo.</li>
+                                    <li>Participación en el Ágora.</li>
+                                    <li><span class="text-red-500 font-medium">Excluyente:</span> Solo hombres libres (no mujeres/esclavos).</li>
+                                    <li>Sorteo y rotación.</li>
+                                </ul>
+                            </td>
+                            <td class="p-4 align-top">
+                                <ul class="list-disc list-inside text-slate-600 space-y-1">
+                                    <li>Tras caída del absolutismo.</li>
+                                    <li>Ilustración y Liberalismo.</li>
+                                    <li>EE.UU. (13 Colonias) y Rev. Francesa.</li>
+                                    <li>Invención: <strong>Representación</strong> (por tamaño del Estado).</li>
+                                </ul>
+                            </td>
+                            <td class="p-4 align-top">
+                                <ul class="list-disc list-inside text-slate-600 space-y-1">
+                                    <li>Post 2da Guerra Mundial.</li>
+                                    <li>Expansión del sufragio universal.</li>
+                                    <li>Derechos sociales.</li>
+                                    <li>Democracia empírica y de partidos.</li>
+                                </ul>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- III. PODER, DOMINACIÓN, SOMETIMIENTO -->
+        <section id="poder" class="scroll-mt-24">
+            <div class="section-header">
+                <div class="icon-box bg-purple-600">
+                    <i class="fas fa-fist-raised"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-slate-900">III. Poder y Dominación</h2>
+            </div>
+
+            <div class="bg-purple-50 border-l-4 border-purple-500 p-4 mb-8 rounded-r-lg">
+                <p class="text-sm text-purple-800 font-medium">Fuentes: Weber, Marx, Gramsci, Foucault, Bourdieu, Han</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8 mb-10">
+                <!-- Definiciones de Autores -->
+                <div class="space-y-4">
+                    <h3 class="text-xl font-bold text-slate-800 mb-4">1. Definiciones de Autores</h3>
+                    
+                    <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-slate-800">
+                        <h4 class="font-bold text-slate-800">Max Weber</h4>
+                        <p class="text-sm text-slate-600 mt-1"><strong>Poder:</strong> Imponer voluntad ante resistencia. <br><strong>Dominación:</strong> Encontrar obediencia. Requiere <em>Legitimidad</em>.</p>
+                    </div>
+                    
+                    <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-red-600">
+                        <h4 class="font-bold text-slate-800">Marx & Gramsci</h4>
+                        <p class="text-sm text-slate-600 mt-1"><strong>Marx:</strong> Expresión económica de clase dominante.<br><strong>Gramsci:</strong> <em>Hegemonía</em> (Consenso cultural/ideológico).</p>
+                    </div>
+
+                    <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-purple-500">
+                        <h4 class="font-bold text-slate-800">Foucault</h4>
+                        <p class="text-sm text-slate-600 mt-1"><strong>Microfísica:</strong> Relación, no posesión. Está en todas partes.<br><strong>Sometimiento:</strong> Cuerpos disciplinados ("dóciles y útiles").</p>
+                    </div>
+
+                    <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-blue-400">
+                        <h4 class="font-bold text-slate-800">Contemporáneos</h4>
+                        <p class="text-sm text-slate-600 mt-1"><strong>Bourdieu:</strong> Violencia Simbólica (interiorizar dominación).<br><strong>Byung-Chul Han:</strong> Auto-explotación (creyéndose libre).</p>
+                    </div>
+                </div>
+
+                <!-- Dimensiones Analíticas -->
+                <div class="bg-slate-900 text-white p-6 rounded-xl shadow-lg">
+                    <h3 class="text-xl font-bold mb-6 border-b border-slate-700 pb-2">2. Las 3 Dimensiones Analíticas</h3>
+                    
+                    <div class="space-y-6">
+                        <div>
+                            <h4 class="text-purple-300 font-bold mb-1">Acceso</h4>
+                            <p class="text-sm text-slate-300">¿Quién llega al poder? (Élites, grupos, clases).</p>
+                        </div>
+                        
+                        <div>
+                            <h4 class="text-purple-300 font-bold mb-1">Distribución (Teorías)</h4>
+                            <ul class="text-sm text-slate-300 list-disc list-inside">
+                                <li><strong>Elitista:</strong> Concentrado en pocos (Mosca, Pareto).</li>
+                                <li><strong>Pluralista:</strong> Disperso en grupos (Dahl).</li>
+                                <li><strong>Clasista:</strong> En clase económica (Marx).</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <h4 class="text-purple-300 font-bold mb-1">Ejercicio</h4>
+                            <p class="text-sm text-slate-300">¿Cómo se aplica? (Coerción, influencia, autoridad).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- IV. ELECCIÓN RACIONAL -->
+        <section id="eleccion" class="scroll-mt-24">
+            <div class="section-header">
+                <div class="icon-box bg-amber-500">
+                    <i class="fas fa-chess"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-slate-900">IV. Elección Racional</h2>
+            </div>
+            
+            <div class="bg-amber-50 border-l-4 border-amber-500 p-4 mb-8 rounded-r-lg">
+                <p class="text-sm text-amber-800 font-medium">Fuente: C. Durán Migliardi - Teoría de Juegos</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-xl border border-amber-100 shadow-sm">
+                    <h3 class="text-lg font-bold mb-3 text-amber-700">Razón vs. Inteligencia</h3>
+                    <p class="text-slate-700 text-sm mb-2">En <i>Rational Choice</i>, la razón es <strong>cálculo</strong>.</p>
+                    <p class="text-slate-600 text-sm">El individuo es un maximizador de utilidad (busca mayor beneficio al menor costo).</p>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="bg-red-50 p-4 rounded-lg border border-red-100">
+                        <h4 class="font-bold text-red-700 text-sm mb-1">Juego Suma Cero</h4>
+                        <p class="text-xs text-red-600">Lo que uno gana, el otro pierde. Conflicto total.</p>
+                    </div>
+                    <div class="bg-green-50 p-4 rounded-lg border border-green-100">
+                        <h4 class="font-bold text-green-700 text-sm mb-1">Juego Suma No Cero</h4>
+                        <p class="text-xs text-green-600">Cooperación posible (win-win). Las instituciones reducen incertidumbre.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- V. DINÁMICA POLÍTICA -->
+        <section id="dinamica" class="scroll-mt-24">
+            <div class="section-header">
+                <div class="icon-box bg-cyan-600">
+                    <i class="fas fa-sync-alt"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-slate-900">V. Dinámica y Regímenes</h2>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-6 mb-10">
+                <!-- Regimenes -->
+                <div class="bg-white p-5 rounded-xl shadow-sm border-t-4 border-red-500">
+                    <h4 class="font-bold text-slate-800 mb-2">Totalitario</h4>
+                    <p class="text-xs text-slate-600">Control total, ideología utópica obligatoria, partido único, terror. (Nazismo, Estalinismo).</p>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm border-t-4 border-gray-500">
+                    <h4 class="font-bold text-slate-800 mb-2">Autoritario <span class="text-xs font-normal text-gray-400">(Flecha hacia arriba)</span></h4>
+                    <p class="text-xs text-slate-600">Pluralismo limitado, mentalidades, desmovilización. Categoría residual/madre.</p>
+                </div>
+                <div class="bg-white p-5 rounded-xl shadow-sm border-t-4 border-blue-500">
+                    <h4 class="font-bold text-slate-800 mb-2">Democrático</h4>
+                    <p class="text-xs text-slate-600">Pluralismo ilimitado, elecciones libres y competitivas, derechos.</p>
+                </div>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-xl p-6">
+                <h3 class="text-lg font-bold mb-4 text-slate-800">Conceptos de Funcionamiento</h3>
+                <div class="grid md:grid-cols-2 gap-8 text-sm">
+                    <ul class="space-y-3">
+                        <li>
+                            <span class="font-bold block text-cyan-700">Competencia vs Competitividad</span>
+                            <span class="text-slate-600">Competencia: Reglas y partidos. Competitividad: Posibilidad real de ganar (margen estrecho).</span>
+                        </li>
+                        <li>
+                            <span class="font-bold block text-cyan-700">Gobiernos Divididos</span>
+                            <span class="text-slate-600">Ejecutivo sin mayoría en Legislativo. Obliga a negociar.</span>
+                        </li>
+                    </ul>
+                    <div class="bg-slate-50 p-4 rounded-lg">
+                        <span class="font-bold block text-slate-800 mb-2">Transición vs Alternancia (México)</span>
+                        <ul class="space-y-2 text-slate-600 text-xs">
+                            <li><strong>Transición:</strong> Cambio de reglas (Autoritarismo -> Democracia).</li>
+                            <li><strong>Alternancia:</strong> Cambio de poder (Rotación).</li>
+                            <li class="mt-2 pt-2 border-t border-slate-200 italic">
+                                1929-2000 (Hegemonía PRI) <br>
+                                2000 (1ª Alt: Fox) -> 2012 (Peña) -> 2018 (AMLO).
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VI. CIENCIA POLÍTICA -->
+        <section id="ciencia" class="scroll-mt-24">
+            <div class="section-header">
+                <div class="icon-box bg-indigo-600">
+                    <i class="fas fa-microscope"></i>
+                </div>
+                <h2 class="text-3xl font-bold text-slate-900">VI. La Ciencia Política</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="space-y-6">
+                    <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-100">
+                        <h3 class="font-bold text-indigo-700 mb-2">Evolución</h3>
+                        <ul class="text-sm text-slate-600 space-y-1">
+                            <li><strong>Moderna:</strong> Maquiavelo (autonomía).</li>
+                            <li><strong>Empírica/Positivista:</strong> Busca "hechos", datos, leyes.</li>
+                            <li><strong>Hibridación:</strong> Apertura a Sociología, Psicología, Economía.</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-red-50 p-5 rounded-xl border border-red-100">
+                        <h3 class="font-bold text-red-800 mb-2">Crítica de Sartori ("¿Por qué ha muerto?")</h3>
+                        <p class="text-sm text-red-700 mb-2">Obsesión con el método (matemáticas) olvidando la sustancia. Se volvió irrelevante ("elefante blanco").</p>
+                        <div class="bg-white p-2 rounded border border-red-200 text-xs text-red-800">
+                            <strong>Razón (Técnica) vs Inteligencia (Comprensión):</strong> Sartori dice que hay mucha racionalidad pero poca inteligencia (ideas).
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="bg-indigo-50 p-5 rounded-xl border border-indigo-100">
+                        <h3 class="font-bold text-indigo-800 mb-2">Pasquino: 3 Demandas</h3>
+                        <ul class="text-sm text-indigo-700 space-y-1 list-disc list-inside">
+                            <li><strong>Intelectual:</strong> Rigor teórico.</li>
+                            <li><strong>Social:</strong> Explicar problemas reales.</li>
+                            <li><strong>Organismos:</strong> Datos para instituciones.</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="bg-green-50 p-5 rounded-xl border border-green-100">
+                        <h3 class="font-bold text-green-800 mb-2">Nota Verde: Intelectual vs Implementación</h3>
+                        <p class="text-sm text-green-700">
+                            <strong>Intelectual:</strong> Teoría Política (Pensar/Filosofía).<br>
+                            <strong>Implementación:</strong> Admón. Pública (Hacer/Gestión).
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="mb-4 font-medium text-white">Examen: Miércoles 12 de noviembre 2025</p>
+            <p class="text-sm text-slate-500 max-w-lg mx-auto">Recordatorio: Distinguir concepto ideal de democracia (griega) vs mecanismo real (representativa), y transición vs alternancia.</p>
+            <div class="mt-8">
+                <a href="#" class="text-slate-400 hover:text-white transition mx-2"><i class="fas fa-arrow-up"></i> Volver arriba</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>
